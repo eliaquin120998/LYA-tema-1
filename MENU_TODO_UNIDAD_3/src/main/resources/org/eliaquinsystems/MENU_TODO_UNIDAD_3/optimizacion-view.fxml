@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.eliaquinsystems.MENU_TODO_UNIDAD_3.TiposDeOptimizacionController"
+            prefWidth="850" prefHeight="500"
+            style="-fx-background-color: #f9f9f9;">
+
+    <center>
+        <TextArea fx:id="codigoArea"
+                  editable="false"
+                  wrapText="true"
+                  style="-fx-font-family: Consolas; -fx-font-size: 14px;"
+                  BorderPane.alignment="CENTER"/>
+    </center>
+
+    <right>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <Button text="Optimización por Mirilla"
+                    onAction="#aplicarMirilla"
+                    style="-fx-font-size: 14px; -fx-background-color: #4CAF50; -fx-text-fill: white; -fx-padding: 10px;"/>
+            <Button text="Optimización Local"
+                    onAction="#aplicarLocal"
+                    style="-fx-font-size: 14px; -fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 10px;"/>
+            <Button text="Optimización Global"
+                    onAction="#aplicarGlobal"
+                    style="-fx-font-size: 14px; -fx-background-color: #9C27B0; -fx-text-fill: white; -fx-padding: 10px;"/>
+            <Button text="Optimización de Ciclos"
+                    onAction="#aplicarCiclos"
+                    style="-fx-font-size: 14px; -fx-background-color: #FF9800; -fx-text-fill: white; -fx-padding: 10px;"/>
+        </VBox>
+    </right>
+
+    <bottom>
+        <Label fx:id="explicacionLabel"
+               text="Haz clic en un tipo de optimización para ver cómo cambia el código."
+               wrapText="true"
+               style="-fx-font-size: 14px; -fx-padding: 10px;"
+               BorderPane.alignment="CENTER"/>
+    </bottom>
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+</BorderPane>

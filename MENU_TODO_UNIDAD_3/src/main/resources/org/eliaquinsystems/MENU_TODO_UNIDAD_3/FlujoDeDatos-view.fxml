@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:controller="org.eliaquinsystems.MENU_TODO_UNIDAD_3.FlujoDeDatosController"
+      spacing="15" alignment="TOP_CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      style="-fx-padding: 20;">
+
+    <Label text="Visualizador de Flujo de Datos con Diagrama"
+           style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Ingrese números (ej: 2,4,6):"/>
+        <TextField fx:id="inputField" prefWidth="200"/>
+        <Button fx:id="startButton" text="Iniciar" onAction="#handleStart"/>
+    </HBox>
+
+    <Button fx:id="nextStepButton" text="Siguiente paso" onAction="#handleNextStep"/>
+
+    <Label fx:id="dataLabel" text=""/>
+
+    <Pane fx:id="diagramPane" prefHeight="300" prefWidth="700"
+          style="-fx-border-color: gray; -fx-background-color: #f9f9f9;"/>
+
+</VBox>

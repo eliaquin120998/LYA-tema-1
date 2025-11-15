@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.eliaquinsystems.MENU_TODO_UNIDAD_3.MirillaController"
+            prefWidth="900" prefHeight="600"
+            style="-fx-background-color: linear-gradient(to bottom, #f0f8ff, #b3e5fc);">
+
+    <top>
+        <Label text="🔍 OPTIMIZADOR DE CÓDIGO — MÉTODO DE MIRILLA"
+               BorderPane.alignment="CENTER"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #004466;
+                      -fx-padding: 15; -fx-background-color: #4fc3f7;"/>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 15;">
+            <HBox spacing="15">
+                <VBox spacing="10" style="-fx-pref-width: 420;">
+                    <Label text="Código Original:" style="-fx-font-weight: bold;"/>
+                    <TextArea fx:id="txtCodigoOriginal"
+                              promptText="Escriba el código aquí..."
+                              wrapText="true"
+                              style="-fx-background-color: #ffffff; -fx-border-color: #004466;"/>
+                </VBox>
+
+                <VBox spacing="10" style="-fx-pref-width: 420;">
+                    <Label text="Código Optimizado:" style="-fx-font-weight: bold;"/>
+                    <TextArea fx:id="txtCodigoOptimizado"
+                              wrapText="true"
+                              editable="false"
+                              style="-fx-background-color: #f9f9f9; -fx-border-color: #004466;"/>
+                </VBox>
+            </HBox>
+
+            <Label text="🧠 Registro de Optimizaciones:" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+            <TableView fx:id="tablaOptimizaciones" prefHeight="200">
+                <columns>
+                    <TableColumn fx:id="colOriginal" text="Instrucción Original" prefWidth="250"/>
+                    <TableColumn fx:id="colOptimizada" text="Optimización Realizada" prefWidth="300"/>
+                    <TableColumn fx:id="colComentario" text="Comentario" prefWidth="300"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+    <bottom>
+        <Button text="⚙️ Optimizar Código"
+                onAction="#optimizarCodigo"
+                BorderPane.alignment="CENTER"
+                style="-fx-background-color: #00bfa5; -fx-text-fill: white; -fx-font-weight: bold;
+                       -fx-pref-width: 220; -fx-padding: 10; -fx-font-size: 15px;"/>
+    </bottom>
+</BorderPane>

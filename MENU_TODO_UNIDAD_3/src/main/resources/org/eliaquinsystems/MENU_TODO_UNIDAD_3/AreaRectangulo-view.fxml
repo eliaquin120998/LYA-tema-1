@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.eliaquinsystems.MENU_TODO_UNIDAD_3.AreaDeRectanguloController">
+
+    <!-- Criterio 1: Legibilidad con labels claros -->
+    <Label text="Ingrese la base:"/>
+    <TextField fx:id="txtBase"/>
+
+    <Label text="Ingrese la altura:"/>
+    <TextField fx:id="txtAltura"/>
+
+    <!-- Botón para calcular el área -->
+    <Button text="Calcular área" onAction="#calcularArea"/>
+
+    <!-- Mostrar el resultado -->
+    <Label fx:id="lblResultado" text="Área: "/>
+</VBox>

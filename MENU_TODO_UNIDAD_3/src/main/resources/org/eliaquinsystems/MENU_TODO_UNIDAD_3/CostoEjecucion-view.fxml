@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.eliaquinsystems.MENU_TODO_UNIDAD_3.CostoDeEjecucionController"
+            prefWidth="520" prefHeight="520"
+            style="-fx-background-color:#E3F2FD;">
+
+    <VBox alignment="CENTER" spacing="15"
+          AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20">
+
+        <Label text="Simulación del Costo de Ejecución"
+               style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+
+        <Label text="Ejemplo: Factorial con métodos Iterativo y Recursivo"
+               style="-fx-font-size:14px;"/>
+
+        <HBox spacing="10" alignment="CENTER">
+            <Label text="Número:"/>
+            <TextField fx:id="txtNumero" prefWidth="100" promptText="Ej. 5"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER">
+            <Button fx:id="btnIterativo" text="Calcular Iterativo"
+                    onAction="#calcularIterativo"
+                    style="-fx-background-color:#4CAF50; -fx-text-fill:white; -fx-padding:6 12;"/>
+            <Button fx:id="btnRecursivo" text="Calcular Recursivo"
+                    onAction="#calcularRecursivo"
+                    style="-fx-background-color:#f44336; -fx-text-fill:white; -fx-padding:6 12;"/>
+        </HBox>
+
+        <VBox spacing="8" alignment="CENTER">
+            <Label fx:id="lblMetodo" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <Label fx:id="lblResultado" style="-fx-font-size:14px;"/>
+
+            <VBox spacing="5">
+                <Label text="Uso de Memoria:"/>
+                <ProgressBar fx:id="memoriaBar" prefWidth="300"/>
+                <Label fx:id="lblMemoria"/>
+            </VBox>
+
+            <VBox spacing="5">
+                <Label text="Uso de Pila:"/>
+                <ProgressBar fx:id="pilaBar" prefWidth="300"/>
+                <Label fx:id="lblPila"/>
+            </VBox>
+        </VBox>
+
+        <Separator prefWidth="400"/>
+
+        <Label text="Visualización de la Pila de Ejecución"
+               style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+
+        <Label fx:id="lblContadorPila" text="Elementos en pila: 0"
+               style="-fx-font-size:14px; -fx-text-fill:#333333;"/>
+
+        <ScrollPane prefHeight="200" prefWidth="200" fitToWidth="true">
+            <VBox fx:id="pilaVisual" alignment="BOTTOM_CENTER" spacing="5"
+                  style="-fx-border-color:#1565C0; -fx-border-radius:10; -fx-background-color:#FFFFFF;">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+            </VBox>
+        </ScrollPane>
+    </VBox>
+</AnchorPane>
